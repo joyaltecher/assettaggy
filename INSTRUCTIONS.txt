@@ -1,0 +1,34 @@
+=========================================
+      ASSET TAG PRO - FINAL RELEASE 🚀
+=========================================
+
+Everything you need to run, scan, and sync your assets is now in this one folder.
+
+QUICK START GUIDE:
+------------------
+1. THE APP:
+   - Make sure you have Node.js installed on your computer.
+   - Open your terminal in this 'AssetTagPro' folder.
+   - Run 'npm run dev' to start the app.
+   - Open 'http://localhost:5173' in your browser.
+
+2. THE GOOGLE SHEET BACKEND:
+   - Open your Google Sheet.
+   - Go to Extensions > Apps Script.
+   - Copy everything from the 'google_apps_script.js' file in this folder into that window.
+   - Click Save, then Deploy > New Deployment (Web App, Execute as Me, Access Anyone).
+   - Paste the URL it gives you into the 'Fixed' tab of the app!
+
+3. WHAT'S IN THIS FOLDER:
+   - /src & /public: The brain and design of your app.
+   - google_apps_script.js: Your sync engine.
+   - /Old_Prototypes: A backup of your original local app (you can delete this if you want).
+
+SYNCING NOTE:
+-------------
+- The 'Entry Serial No.' now auto-syncs with the sheet! 
+- Click the small 'Sync' arrow next to the Serial Number if you ever need to manually refresh it.
+
+You can now safely DELETE the old folders 'asset-tagger-web' and 'asset-tagging-app' from your D: drive to keep things clean.
+
+Happy Tagging!
